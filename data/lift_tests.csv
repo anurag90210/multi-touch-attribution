@@ -1,0 +1,5 @@
+channel,test_type,exposed_people,exposed_orders,holdout_people,holdout_orders,exposed_spend
+youtube,audience holdout,99965,8466,100035,7554,42568.66
+meta_prospecting,audience holdout,100417,8490,99583,7628,45663.66
+meta_retargeting,audience holdout,99716,8469,100284,8598,36989.62
+brand_search,geo holdout,99829,8464,100171,8404,57466.56

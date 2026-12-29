@@ -1,0 +1,9 @@
+# 46 MB simulated file, recreated by generate_data.py or run_analysis.py
+data/touchpoints.csv
+
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
